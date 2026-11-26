@@ -118,7 +118,7 @@ class RawForgeLoss(torch.nn.Module):
         self.l1_weight = l1_weight
         self.msssim_weight = msssim_weight
         self.perceptual_weight = perceptual_weight
-        self.perceptual_loss = perceptual_loss or VGG16PerceptualL1()
+        self.perceptual_loss = (perceptual_loss or VGG16PerceptualL1()) if perceptual_weight else None
         self.perceptual_chunk_size = perceptual_chunk_size
         self.checkpoint_perceptual = checkpoint_perceptual
         self.msssim_loss = MS_SSIM_loss()
@@ -161,7 +161,7 @@ class RawForgeLoss(torch.nn.Module):
         input = self.apply_gamma(input)
         target = self.apply_gamma(target)
         shadow_l1 = self.shadow_weighted_l1(input, target)
-        perceptual = self.chunked_perceptual_loss(input, target)
+        perceptual = self.chunked_perceptual_loss(input, target) if self.perceptual_weight else 0
         return (
             self.l1_weight * shadow_l1
             + self.msssim_weight * self.msssim_loss(input, target)
@@ -191,6 +191,7 @@ losses = {
     "l1_msssim_loss": L1MSSSIMLoss,
     "shadow_l1_msssim_loss": ShadowL1MSSSIMLoss,
     "rawforge_loss": RawForgeLoss,
+    "rawforge_no_vgg_loss": partial(RawForgeLoss, perceptual_weight=0),
     "rawforge_detail_loss": partial(RawForgeLoss, perceptual_weight=0.035),
 }
 # metrics = losses | {"msssim": MS_SSIM_metric}  # python 3.8 / 3.10 compat

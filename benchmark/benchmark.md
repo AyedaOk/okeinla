@@ -10,17 +10,14 @@ cd darktable-ai
 git checkout c0fb3ed
 git submodule update --init vendor/rawnind_jddc
 uv sync --group rawnind
-uv run dtai setup rawdenoise-okeinla
-uv run dtai convert rawdenoise-okeinla
 uv run dtai setup rawdenoise-nind
 uv run dtai convert rawdenoise-nind
 ```
 
-Skip setup and conversion if you have both FP32 Bayer ONNX files in `output/`.
-Run the benchmark:
+Set `SNAP` to the absolute path of the pinned [Okeinla 1.1 snapshot](https://huggingface.co/AyedaOk/okeinla/tree/699e832c7af22515b7d746b23ad2fce9c678608d). Use its published ONNX for the Okeinla input:
 
 ```sh
-uv run --group rawnind python "$benchmark"
+uv run --group rawnind python "$benchmark" --okeinla "$SNAP/onnx/model_bayer.onnx"
 ```
 
 The full run downloads about 5.7 GB and scores 133 images on CPU. To check RAM

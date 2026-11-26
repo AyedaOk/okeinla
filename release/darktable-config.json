@@ -1,0 +1,32 @@
+{
+    "id": "rawdenoise-okeinla",
+    "name": "Okeinla",
+    "description": "NAFNet Bayer RAW denoiser and demosaicker",
+    "task": "rawdenoise",
+    "arch": "nafnet",
+    "backend": "onnx",
+    "version": "1.1",
+    "tiling": true,
+    "model_card": {
+        "long_description": "Okeinla 1.1 continues training from Okeinla 1.0 for 100,000 Adam updates without VGG perceptual loss.",
+        "scope": "Bayer raw denoising and demosaicing",
+        "source": "https://huggingface.co/AyedaOk/okeinla",
+        "license": "GPL-3.0",
+        "author": "Ay\u00e9da Okambawa",
+        "upstream_author": "Benoit Brummer (UCLouvain)",
+        "training_data": "RawNIND and Okeinla v1",
+        "training_data_license": "CC BY-SA 4.0"
+    },
+    "attributes": {
+        "input_sizes": [
+            512
+        ],
+        "model_bayer": {
+            "input_kind": "bayer_v1",
+            "bayer_orientation": "force_rggb",
+            "edge_pad": "mirror_cropped",
+            "wb_norm": "none",
+            "output_scale": "match_gain"
+        }
+    }
+}

@@ -15,6 +15,7 @@ import sys
 import math
 import time
 import unittest
+from pathlib import Path
 from typing import Literal, NamedTuple, Optional, Union
 from typing import NotRequired, TypedDict
 import tqdm
@@ -59,6 +60,29 @@ class RawDatasetOutput(TypedDict):
 
 MatchGainMode = Literal["input", "output", "never", "target"]
 TARGET_GAIN_MIN = 0.5
+
+
+def load_crop_descriptor(content_fpath):
+    contents = utilities.load_yaml(content_fpath, error_on_404=True)
+    dataset_root = Path(content_fpath).absolute().parent
+    marker = f'/datasets/{dataset_root.name}/'
+
+    def relocate(value):
+        if isinstance(value, list):
+            for item in value:
+                relocate(item)
+        elif isinstance(value, dict):
+            for key, item in value.items():
+                if isinstance(key, str) and key.endswith('fpath') and isinstance(item, str) and item.startswith('/') and marker in item:
+                    suffix = Path(item.split(marker, 1)[1])
+                    if suffix.is_absolute() or '..' in suffix.parts:
+                        raise ValueError(f'Invalid dataset-local path: {item}')
+                    value[key] = str(dataset_root / suffix)
+                else:
+                    relocate(item)
+
+    relocate(contents)
+    return contents
 
 
 def normalize_match_gain(match_gain) -> MatchGainMode:
@@ -329,7 +353,7 @@ class TestDataLoader:
         # add all images to test_reserve:
         test_reserve = []
         for content_fpath in content_fpaths:
-            for image in utilities.load_yaml(content_fpath, error_on_404=True):
+            for image in load_crop_descriptor(content_fpath):
                 # get the directory name of the image (not the full path)
                 dn = os.path.basename(os.path.dirname(image["f_fpath"]))
                 if dn == "gt":
@@ -371,7 +395,7 @@ class CleanProfiledRGBCleanBayerImageCropsDataset(
             logging.info(
                 f"CleanProfiledRGBCleanBayerImageCropsDataset.__init__: loading {content_fpath}"
             )
-            ds_content = utilities.load_yaml(content_fpath, error_on_404=True)
+            ds_content = load_crop_descriptor(content_fpath)
             for all_metadata in tqdm.tqdm(ds_content):
                 if toy_dataset and len(self._dataset) >= TOY_DATASET_LEN:
                     break
@@ -464,7 +488,7 @@ class CleanProfiledRGBCleanProfiledRGBImageCropsDataset(
             logging.info(
                 f"CleanProfiledRGBCleanProfiledRGBImageCropsDataset.__init__: loading {content_fpath}"
             )
-            ds_content = utilities.load_yaml(content_fpath, error_on_404=True)
+            ds_content = load_crop_descriptor(content_fpath)
             for all_metadata in tqdm.tqdm(ds_content):
                 if toy_dataset and len(self._dataset) >= TOY_DATASET_LEN:
                     break
@@ -581,9 +605,7 @@ class CleanProfiledRGBNoisyBayerImageCropsDataset(
         assert bayer_only
         # contents: list[dict] = utilities.load_yaml(content_fpath)
         for content_fpath in content_fpaths:
-            contents = utilities.load_yaml(
-                content_fpath, error_on_404=True
-            )  # python 3.8 incompat
+            contents = load_crop_descriptor(content_fpath)
             for image in contents:
                 if toy_dataset and len(self._dataset) >= TOY_DATASET_LEN:
                     break
@@ -777,9 +799,7 @@ class CleanProfiledRGBNoisyProfiledRGBImageCropsDataset(
         self.data_pairing = data_pairing
         # contents: list[dict] = utilities.load_yaml(content_fpath)
         for content_fpath in content_fpaths:
-            contents = utilities.load_yaml(
-                content_fpath, error_on_404=True
-            )  # python38 incompat
+            contents = load_crop_descriptor(content_fpath)
             for image in contents:
                 if toy_dataset and len(self._dataset) >= TOY_DATASET_LEN:
                     break

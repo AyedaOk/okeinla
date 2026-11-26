@@ -46,6 +46,16 @@ from rawnind.tools import find_best_expname_iteration
 BREAKPOINT_ON_ERROR = False
 
 
+def finite_backward(loss, optimizer):
+    optimizer.zero_grad()
+    if not torch.isfinite(loss).all():
+        raise FloatingPointError('Non-finite training loss; optimizer update refused')
+    loss.backward()
+    gradients = [p.grad for group in optimizer.param_groups for p in group['params'] if p.grad is not None]
+    if gradients and not torch.stack([torch.isfinite(g).all() for g in gradients]).all():
+        raise FloatingPointError('Non-finite training gradient; optimizer update refused')
+
+
 def seed_dataloader_worker(_worker_id: int) -> None:
     worker_seed = torch.initial_seed() % 2**32
     random.seed(worker_seed)
@@ -336,6 +346,8 @@ class ImageToImageNN:
                 "skip_initial_validation",
                 "spam",
                 "minimize_threads",
+                "small_shm",
+                "small_shm_4",
                 "toy_dataset",
             ],
             help=f"Debug options",
@@ -619,6 +631,11 @@ class ImageToImageNNTraining(ImageToImageNN):
         )
         parser.add_argument(
             "--tot_steps", type=int, help="Number of training steps", required=True
+        )
+        parser.add_argument(
+            "--count_optimizer_updates",
+            action="store_true",
+            help="Count completed optimizer updates instead of historical nominal steps",
         )
 
         parser.add_argument(
@@ -1100,6 +1117,7 @@ class ImageToImageNNTraining(ImageToImageNN):
                 completed_updates=completed_training_steps,
                 pass_capacity=pass_capacity,
                 interrupted=self.stop_requested,
+                count_optimizer_updates=self.count_optimizer_updates,
             )
             self.step_n += nominal_training_steps
             logging.info(
@@ -1157,10 +1175,13 @@ class ImageToImageNNTraining(ImageToImageNN):
         completed_updates: int,
         pass_capacity: int,
         interrupted: bool,
+        count_optimizer_updates: bool = False,
     ) -> int:
         """Preserve historical step labels while checkpointing partial passes."""
         if completed_updates <= 0:
             return 0
+        if count_optimizer_updates:
+            return completed_updates
         if not interrupted:
             return requested_steps
         if pass_capacity <= 0:
@@ -1275,9 +1296,13 @@ class ImageToImageNNTraining(ImageToImageNN):
                     **class_specific_arguments,
                 )
 
+            small_shm = {"small_shm", "small_shm_4"}.intersection(self.debug_options)
             if "1thread" in self.debug_options:
                 num_threads_cc = 0
                 num_threads_cn = 0
+            elif small_shm:
+                num_threads_cc = 1
+                num_threads_cn = 3 if "small_shm_4" in self.debug_options else 2
             elif "minimize_threads" in self.debug_options:
                 num_threads_cc = self.batch_size_clean
                 num_threads_cn = self.batch_size_noisy
@@ -1294,6 +1319,7 @@ class ImageToImageNNTraining(ImageToImageNN):
                 shuffle=True,
                 pin_memory=True,
                 num_workers=num_threads_cc,
+                prefetch_factor=1 if num_threads_cc and small_shm else None,
                 worker_init_fn=seed_dataloader_worker if self.seed is not None else None,
                 generator=self._make_dataloader_generator(0),
             )
@@ -1303,6 +1329,7 @@ class ImageToImageNNTraining(ImageToImageNN):
                 shuffle=True,
                 pin_memory=True,
                 num_workers=num_threads_cn,
+                prefetch_factor=1 if num_threads_cn and small_shm else None,
                 worker_init_fn=seed_dataloader_worker if self.seed is not None else None,
                 generator=self._make_dataloader_generator(1),
             )
@@ -1680,8 +1707,11 @@ class PRGBImageToImageNNTraining(ImageToImageNNTraining):
         # print(f"loss time: {time.time()-last_time}")
         # last_time = time.time()
         # backpropagate and optimize
-        optimizer.zero_grad()
-        loss.backward()
+        try:
+            finite_backward(loss, optimizer)
+        except FloatingPointError:
+            torch.save(batch, os.path.join(self.save_dpath, "nonfinite_batch.pt"))
+            raise
         # print(f"backward time: {time.time()-last_time}")
         # last_time = time.time()
         optimizer.step()
@@ -1995,8 +2025,11 @@ class BayerImageToImageNNTraining(ImageToImageNNTraining, BayerImageToImageNN):
         if "timing" in self.debug_options or "spam" in self.debug_options:
             logging.debug(f"loss time: {time.time() - last_time}")
             last_time = time.time()
-        optimizer.zero_grad()
-        loss.backward()
+        try:
+            finite_backward(loss, optimizer)
+        except FloatingPointError:
+            torch.save(batch, os.path.join(self.save_dpath, "nonfinite_batch.pt"))
+            raise
         # print(f"backward time: {time.time()-last_time}")
         # last_time = time.time()
 

@@ -35,12 +35,17 @@ class CropMethod(Enum):
 
 def _oiio_img_fpath_to_np(fpath: str):
     inp = oiio.ImageInput.open(fpath)
-    spec = inp.spec()
-    pixels = inp.read_image(0, 0, 0, spec.nchannels, spec.format)
-    # move channels to first dimension
-    pixels = np.moveaxis(pixels, -1, 0)
-    inp.close()
-    return pixels
+    if inp is None:
+        raise ValueError(f'Cannot open image: {fpath}')
+    try:
+        spec = inp.spec()
+        pixels = inp.read_image(format=oiio.FLOAT if spec.format == oiio.HALF else spec.format)
+        error = inp.geterror()
+        if pixels is None or error or not np.isfinite(pixels).all():
+            raise ValueError(f'Invalid decoded image: {fpath}: {error}')
+        return np.moveaxis(pixels, -1, 0)
+    finally:
+        inp.close()
 
 
 def _opencv_img_fpath_to_np(fpath: str):

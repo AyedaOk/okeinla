@@ -99,7 +99,7 @@ def fetch_crops_list(image_set, gt_fpath, f_fpath, is_bayer, ds_base_dpath):
                         coordinates_gt = get_coordinates(fn_gt)
                         if coordinates == coordinates_gt:
                             crop = {
-                                "coordinates": coordinates,
+                                "coordinates": [c * 2 for c in coordinates] if is_bayer else coordinates,
                                 "f_linrec2020_fpath": os.path.join(
                                     prgb_image_set_dpath, "gt" if f_is_gt else "", fn_f
                                 ),

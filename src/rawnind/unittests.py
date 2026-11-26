@@ -1,4 +1,5 @@
 import unittest
+from unittest.mock import Mock
 import sys
 import random
 import json
@@ -101,6 +102,35 @@ class TestRawproc(unittest.TestCase):
             interrupted=True,
         )
         self.assertEqual(nominal_steps, 2500)
+
+    def test_optimizer_update_loop_crosses_short_dataloader_passes(self):
+        trainer = object.__new__(BayerImageToImageNNTraining)
+        trainer.init_step = 0
+        trainer.tot_steps = 7
+        trainer.val_interval = trainer.test_interval = trainer.patience = 100
+        trainer.debug_options = ['skip_initial_validation']
+        trainer.stop_requested = False
+        trainer.count_optimizer_updates = True
+        trainer.cleanclean_dataloader = trainer.cleannoisy_dataloader = [None] * 3
+        trainer.cleannoisy_val_dataloader = []
+        trainer.optimizer = None
+        trainer.loss = 'mse'
+        trainer.json_saver = Mock()
+        trainer.validate_or_test = Mock(return_value={'mse': 1.0})
+        trainer.cleanup_models = Mock()
+        trainer.save_model = Mock()
+        updates = []
+
+        def train(**kwargs):
+            trainer.last_num_training_steps = min(3, kwargs['num_steps'])
+            updates.append(trainer.last_num_training_steps)
+            return 1.0
+
+        trainer.train = train
+        trainer.training_loop()
+        self.assertEqual(updates, [3, 3, 1])
+        self.assertEqual(trainer.step_n, 7)
+        self.assertEqual(trainer.save_model.call_args.args, (7,))
 
     def test_l1_msssim_loss(self):
         torch.manual_seed(2026)

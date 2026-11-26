@@ -1,15 +1,13 @@
 {
   "name": "Okeinla",
-  "version": "1.0",
+  "version": "1.1",
   "author": "Ayeda Okambawa",
-  "checkpoint_step": 2940000,
-  "checkpoint_sha256": "93f90d2d20edef1035291adebcfe8833a7778a30b8395610ccf19d475ea362fc",
-  "onnx_sha256": "76077c2312cae19eb87aa7f5c6879d29324f556d4ba06ed36c50c1f021cc9c7c",
+  "checkpoint_step": 100000,
+  "checkpoint_sha256": "b97f0e872ea7c34eb98cec7485f5a1dfb97d4c20322ac0ff947d33856cc617e5",
+  "onnx_sha256": "7ea8dc9e562eb554e11ad808f551bdc8989258e222bb3846c23d21ce8acf9543",
   "upstream_repository": "https://github.com/trougnouf/rawnind_jddc",
   "upstream_base": "4d455aa",
   "hugging_face_model_url": "https://huggingface.co/AyedaOk/okeinla",
-  "hugging_face_status": "private repository",
-  "rawlab_model_url": "https://huggingface.co/AyedaOk/rawlab-models",
   "model_license": "GPL-3.0-only",
   "dataset_name": "Okeinla dataset",
   "dataset_license": "CC-BY-SA-4.0",
@@ -52,12 +50,65 @@
       "selected_step": 2940000,
       "run_target_step": 2950000,
       "config": "src/rawnind/config/m8_nafnet32_rawforge_detail_continue_seed2026.yaml"
+    },
+    {
+      "stage": "m8_no_vgg_20k",
+      "start_update": 0,
+      "end_update": 20000,
+      "learning_rate": 2e-06,
+      "config": "release/configs/m8_no_vgg_20k.yaml"
+    },
+    {
+      "stage": "m8_no_vgg_100k",
+      "start_update": 20000,
+      "end_update": 35000,
+      "learning_rate": 2e-06,
+      "config": "release/configs/m8_no_vgg_100k.yaml"
+    },
+    {
+      "stage": "m8_no_vgg_100k_resume35k",
+      "start_update": 35000,
+      "end_update": 100000,
+      "learning_rate": 2e-06,
+      "config": "release/configs/m8_no_vgg_100k_resume35k.yaml"
     }
   ],
   "reproduction_limits": [
-    "Okeinla dataset v1 and trainable checkpoints await publication",
-    "Historical nominal checkpoint steps are not optimizer update counts",
-    "M5B involved resumes and optimizer resets; no bitwise retraining claim"
+    "Historical M5B/M8 checkpoint labels are nominal; the 1.1 counter measures completed optimizer updates.",
+    "Exact local RAW inventories, generated crop/mask trees, alignment descriptors and intermediate milestone checkpoints are not part of the model release. Training used deterministic: false."
   ],
-  "hugging_face_revision": "5a4d9d9ff707634f9edda17a8cd5388921bd6ad0"
+  "hugging_face_revision": "699e832c7af22515b7d746b23ad2fce9c678608d",
+  "optimizer_sha256": "7e5b556c7e372c4f4b4f57b930200cf1e49a6f08b139d36e23ae03f52073bedb",
+  "dtmodel_sha256": "86310a25624c6408c94ba8e3f2d8c727ead0e223d867ed40bdad57799f49cea9",
+  "adapter_metadata_sha256": "d8f7a193423061eabd4f660b0448a575267f00f17e363d3286616ca02c21a19c",
+  "hf_sha256sums_sha256": "c01338f1dc93ef74dcfc8cb9c60224fd4a9a72c35cbd47ece15cbac2d4d368d7",
+  "parent_release": {
+    "version": "1.0",
+    "hugging_face_revision": "7d4480d305ac9a425832afb9c110ee0b1af0200a",
+    "source_revision": "8ce1e395ea1fc60d0682466ba453a349eb7cdcab",
+    "checkpoint_sha256": "93f90d2d20edef1035291adebcfe8833a7778a30b8395610ccf19d475ea362fc",
+    "optimizer_sha256": "fe2af588aa14131deae4c809c1c3d25526f44fa01934ccb421ce36b917608b83",
+    "adam_step": 11425
+  },
+  "adam_step": 111425,
+  "evaluation": {
+    "protocol": "darktable-ai-direct-rgb-v1",
+    "dataset": "AyedaOk/rawbench-dataset",
+    "dataset_revision": "978c222c700b2dda9b4aa96af5fc54dad1fa6e87",
+    "images": 133,
+    "benchmark_sha256": "41c78ec43e247c5d8fe83cb0aa4aae19538c285353f11aadfac53a3967b85983",
+    "alignment_sha256": "eb18a32227087d1f914d70943f8cc896ba482523b200ea540cef1cbf325b0db9",
+    "model": "okeinla-no-vgg-100k-direct-rgb",
+    "psnr_db": 47.603752,
+    "ms_ssim": 0.996956,
+    "hfen": 0.541995,
+    "mean_delta_e00": 1.1425
+  },
+  "training_data": {
+    "verified_split_sha256": "341de9df121d966df1333dd61c2b4141ce6c996375b7817f7a823da81bc766d9",
+    "original_descriptor_sha256": {
+      "RawNIND_Okeinla_rebuild_20261024": "6a9a6e4a341bfd06af9ee9c135369c64ff365262c748bb61a6e93e53e92db498",
+      "RawNIND_rebuild_20261024": "ec7abcb93b6ffbc4422e3ef9e9cf50da16ddf3f8b966c2c64e8c7e8aaa7e046b"
+    }
+  }
 }

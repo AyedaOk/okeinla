@@ -1,10 +1,10 @@
-# Okeinla
+# Okeinla 1.1
 
 Okeinla is a Bayer RAW denoising and demosaicing model built on
-[RawNIND](https://github.com/trougnouf/rawnind_jddc) and NAFNet.
+[RawNIND](https://github.com/trougnouf/rawnind_jddc) and NAFNet. Version 1.1 fine-tunes 1.0 for 100,000 Adam updates without VGG perceptual loss.
 
-- [Model weights and application packages](https://huggingface.co/AyedaOk/okeinla)
-- [Okeinla dataset](https://huggingface.co/datasets/AyedaOk/okeinla-dataset)
+- [Download the weights, optimizer, ONNX and darktable package](https://huggingface.co/AyedaOk/okeinla/tree/699e832c7af22515b7d746b23ad2fce9c678608d)
+- [Inference, export and training recipe](release/README.md) · [artifact hashes](release.json) · [Okeinla dataset](https://huggingface.co/datasets/AyedaOk/okeinla-dataset)
 
 ## Setup
 
