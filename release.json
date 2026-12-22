@@ -80,7 +80,7 @@
   "bayer_hugging_face_revision": "699e832c7af22515b7d746b23ad2fce9c678608d",
   "optimizer_sha256": "7e5b556c7e372c4f4b4f57b930200cf1e49a6f08b139d36e23ae03f52073bedb",
   "dtmodel_sha256": "9f27ccc29a3926e2940df33e300a276407af5cbdcde8d6f9ce776301e307419b",
-  "hf_sha256sums_sha256": "bb8d641393c2b398ea85c2666be9ef43770b98add2e06cff476541c0d4f7c6be",
+  "hf_sha256sums_sha256": "e8bba26e217c299d8280297e44a96d2687a76176cde376e6ff27755c34f5486c",
   "linear": {
     "checkpoint_step": 1224802,
     "adam_step": 1224802,
