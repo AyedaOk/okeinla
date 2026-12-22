@@ -1,10 +1,15 @@
-# Okeinla 1.1
+# Okeinla 1.2
 
-Okeinla is a Bayer RAW denoising and demosaicing model built on
-[RawNIND](https://github.com/trougnouf/rawnind_jddc) and NAFNet. Version 1.1 fine-tunes 1.0 for 100,000 Adam updates without VGG perceptual loss.
+Okeinla is a RAW denoiser built on [RawNIND](https://github.com/trougnouf/rawnind_jddc) and NAFNet. The darktable package contains two models: one that denoises and demosaics Bayer RAWs in one pass, and one that denoises linear Rec.2020 RGB after demosaicing, including X-Trans images.
 
-- [Download the weights, optimizer, ONNX and darktable package](https://huggingface.co/AyedaOk/okeinla/tree/699e832c7af22515b7d746b23ad2fce9c678608d)
-- [Inference, export and training recipe](release/README.md) · [artifact hashes](release.json) · [Okeinla dataset](https://huggingface.co/datasets/AyedaOk/okeinla-dataset)
+- [Download the darktable package, ONNX models, PyTorch weights and optimizer states](https://huggingface.co/AyedaOk/okeinla)
+- [Inference, export and training](release/README.md) · [Artifact checksums](release.json) · [Okeinla dataset](https://huggingface.co/datasets/AyedaOk/okeinla-dataset)
+
+## Version history
+
+- **1.2:** Keeps the 1.1 Bayer model and adds the linear Rec.2020 RGB denoiser.
+- **[1.1](https://huggingface.co/AyedaOk/okeinla/tree/v1.1):** Fine-tunes the original Bayer model for 100,000 Adam updates without VGG perceptual loss.
+- **[1.0](https://huggingface.co/AyedaOk/okeinla/tree/v1.0):** Original Bayer denoising and demosaicing model.
 
 ## Setup
 

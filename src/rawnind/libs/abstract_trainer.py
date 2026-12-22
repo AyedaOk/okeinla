@@ -8,7 +8,9 @@ TODO test
 """
 
 import itertools
+import argparse
 import glob
+import hashlib
 import logging
 import os
 import platform
@@ -46,8 +48,9 @@ from rawnind.tools import find_best_expname_iteration
 BREAKPOINT_ON_ERROR = False
 
 
-def finite_backward(loss, optimizer):
-    optimizer.zero_grad()
+def finite_backward(loss, optimizer, zero_grad=True):
+    if zero_grad:
+        optimizer.zero_grad()
     if not torch.isfinite(loss).all():
         raise FloatingPointError('Non-finite training loss; optimizer update refused')
     loss.backward()
@@ -570,6 +573,14 @@ class ImageToImageNNTraining(ImageToImageNN):
 
     def autocomplete_args(self, args):
         super().autocomplete_args(args)
+        if args.microbatch_size < 0 or (args.microbatch_size and (
+            args.in_channels != 3 or args.loss not in ("rawforge_detail_loss", "rawforge_no_vgg_loss")
+        )):
+            raise ValueError("Microbatching requires an RGB RawForge detail or no-VGG loss")
+        if args.train_loader_workers is not None and args.train_loader_workers < 0:
+            raise ValueError("train_loader_workers must be non-negative")
+        if args.loader_prefetch_factor is not None and args.loader_prefetch_factor < 1:
+            raise ValueError("loader_prefetch_factor must be positive")
         if not args.val_crop_size:
             args.val_crop_size = args.test_crop_size
         if args.val_reserve is None:
@@ -637,6 +648,10 @@ class ImageToImageNNTraining(ImageToImageNN):
             action="store_true",
             help="Count completed optimizer updates instead of historical nominal steps",
         )
+        parser.add_argument("--xtrans_train_fraction", type=float)
+        parser.add_argument("--microbatch_size", type=int, default=0)
+        parser.add_argument("--train_loader_workers", type=int)
+        parser.add_argument("--loader_prefetch_factor", type=int)
 
         parser.add_argument(
             "--val_interval",
@@ -679,7 +694,7 @@ class ImageToImageNNTraining(ImageToImageNN):
         parser.add_argument(
             "--bayer_only",
             help="Only use images which are available in Bayer format.",
-            action="store_true",
+            action=argparse.BooleanOptionalAction,
         )
         parser.add_argument(
             "--transfer_function",
@@ -916,6 +931,10 @@ class ImageToImageNNTraining(ImageToImageNN):
                 else:
                     image_key = i
 
+                if "y_fpath" in batch and self.in_channels == 3:
+                    image_key = str(image_key) + "_" + hashlib.sha256(
+                        repr((batch.get("gt_fpath"), batch["y_fpath"], i)).encode()
+                    ).hexdigest()[:16]
                 if save_individual_results and image_key in individual_results:
                     for lossn, lossv in individual_results[image_key].items():
                         if lossn not in losses:
@@ -1081,6 +1100,13 @@ class ImageToImageNNTraining(ImageToImageNN):
             self.lr_adjustment_allowed_step = (
                 max(validation_best_steps, default=self.step_n) + self.patience
             )
+        if vars(self).get("in_channels") == 3 and vars(self).get("load_path"):
+            if vars(self).get("reset_lr") or vars(self).get("reset_optimizer"):
+                self.lr_adjustment_allowed_step = self.init_step + self.patience
+            else:
+                self.lr_adjustment_allowed_step = self.optimizer.param_groups[0].get(
+                    "lr_adjustment_allowed_step", self.lr_adjustment_allowed_step
+                )
         # training loop
         while self.step_n < self.tot_steps:
             if self.stop_requested:
@@ -1313,26 +1339,52 @@ class ImageToImageNNTraining(ImageToImageNN):
                 num_threads_cn = max(
                     self.batch_size_noisy + 1, int(self.batch_size_noisy * 1.5)
                 )
+            sampler_cc = sampler_cn = None
+            if self.train_loader_workers is not None:
+                num_threads_cc = num_threads_cn = self.train_loader_workers
+            prefetch = self.loader_prefetch_factor or (1 if small_shm else None)
+            fraction = self.xtrans_train_fraction
+            if fraction is not None:
+                if not 0 < fraction < 1 or self.in_channels != 3 or cleanclean_dataset is not cleannoisy_dataset:
+                    raise ValueError("Mixed sampling requires noisy-only RGB training and a fraction between 0 and 1")
+                rows = cleannoisy_dataset._dataset
+                xtrans = sum(not row["is_bayer"] for row in rows)
+                bayer = len(rows) - xtrans
+                if not xtrans or not bayer:
+                    raise ValueError("Mixed sampling requires both Bayer and X-Trans pairs")
+                weights = [(1 - fraction) / bayer if row["is_bayer"] else fraction / xtrans for row in rows]
+                sampler_cc = torch.utils.data.WeightedRandomSampler(
+                    weights, len(rows), generator=self._make_dataloader_generator(2)
+                )
+                sampler_cn = torch.utils.data.WeightedRandomSampler(
+                    weights, len(rows), generator=self._make_dataloader_generator(3)
+                )
             self.cleanclean_dataloader = torch.utils.data.DataLoader(
                 dataset=cleanclean_dataset,
                 batch_size=self.batch_size_clean,
-                shuffle=True,
+                shuffle=sampler_cc is None,
+                sampler=sampler_cc,
                 pin_memory=True,
                 num_workers=num_threads_cc,
-                prefetch_factor=1 if num_threads_cc and small_shm else None,
+                drop_last=bool(self.microbatch_size),
+                prefetch_factor=prefetch if num_threads_cc else None,
                 worker_init_fn=seed_dataloader_worker if self.seed is not None else None,
                 generator=self._make_dataloader_generator(0),
             )
             self.cleannoisy_dataloader = torch.utils.data.DataLoader(
                 dataset=cleannoisy_dataset,
                 batch_size=self.batch_size_noisy,
-                shuffle=True,
+                shuffle=sampler_cn is None,
+                sampler=sampler_cn,
                 pin_memory=True,
                 num_workers=num_threads_cn,
-                prefetch_factor=1 if num_threads_cn and small_shm else None,
+                drop_last=bool(self.microbatch_size),
+                prefetch_factor=prefetch if num_threads_cn else None,
                 worker_init_fn=seed_dataloader_worker if self.seed is not None else None,
                 generator=self._make_dataloader_generator(1),
             )
+            if self.microbatch_size and not min(len(self.cleanclean_dataloader), len(self.cleannoisy_dataloader)):
+                raise ValueError("Mixed RGB training requires at least one complete batch per loader")
         # FIXME put back tab
         start_time = time.time()
         cleannoisy_val_dataset = val_dataset_class(
@@ -1377,6 +1429,8 @@ class ImageToImageNNTraining(ImageToImageNN):
     def save_model(self, step: int) -> None:
         fpath = os.path.join(self.save_dpath, "saved_models", f"iter_{step}.pt")
         torch.save(self.model.state_dict(), fpath)
+        if self.in_channels == 3:
+            self.optimizer.param_groups[0]["lr_adjustment_allowed_step"] = self.lr_adjustment_allowed_step
         torch.save(self.optimizer.state_dict(), fpath + ".opt")
 
     def cleanup_models(self):
@@ -1602,8 +1656,26 @@ class PRGBImageToImageNNTraining(ImageToImageNNTraining):
             batch = self.repack_batch(batch, self.device)
         except KeyError as e:
             logging.error(e)
-        # print(f"repacking time: {time.time()-last_time}")
-        # last_time = time.time()
+        count = len(batch["y_crops"])
+        size = self.microbatch_size or count
+        optimizer.zero_grad()
+        total = 0.0
+        for start in range(0, count, size):
+            chunk = {key: value[start:start + size] for key, value in batch.items()}
+            loss = self.compute_rgb_loss(chunk, output_train_images, start)
+            weight = len(chunk["y_crops"]) / count
+            try:
+                finite_backward(loss * weight, optimizer, zero_grad=False)
+            except FloatingPointError:
+                optimizer.zero_grad()
+                torch.save(batch, os.path.join(self.save_dpath, "nonfinite_batch.pt"))
+                raise
+            total += loss.item() * weight
+            del loss
+        optimizer.step()
+        return total
+
+    def compute_rgb_loss(self, batch, output_train_images=False, crop_offset=0):
         model_output = self.model(batch["y_crops"])
 
         reconstructed_image = model_output
@@ -1646,7 +1718,7 @@ class PRGBImageToImageNNTraining(ImageToImageNNTraining):
                     reconstructed_image[i].detach().cpu().numpy(),
                     os.path.join(
                         visu_save_dir,
-                        f"train_{i}_reconstructed.exr",
+                        f"train_{i + crop_offset}_reconstructed.exr",
                     ),
                     color_profile="lin_rec2020",
                 )
@@ -1656,7 +1728,7 @@ class PRGBImageToImageNNTraining(ImageToImageNNTraining):
                     .numpy(),
                     os.path.join(
                         visu_save_dir,
-                        f"train_{i}_reconstructed_masked.exr",
+                        f"train_{i + crop_offset}_reconstructed_masked.exr",
                     ),
                     color_profile="lin_rec2020",
                 )
@@ -1665,7 +1737,7 @@ class PRGBImageToImageNNTraining(ImageToImageNNTraining):
                     (batch["y_crops"][i]).cpu().numpy(),
                     os.path.join(
                         visu_save_dir,
-                        f"train_{i}_input.exr",
+                        f"train_{i + crop_offset}_input.exr",
                     ),
                     color_profile="lin_rec2020",
                 )
@@ -1673,13 +1745,13 @@ class PRGBImageToImageNNTraining(ImageToImageNNTraining):
                     batch["x_crops"][i].cpu().numpy(),
                     os.path.join(
                         visu_save_dir,
-                        f"train_{i}_gt.exr",
+                        f"train_{i + crop_offset}_gt.exr",
                     ),
                     color_profile="lin_rec2020",
                 )
                 raw.hdr_nparray_to_file(
                     self.transfer(batch["x_crops"][i]).cpu().numpy(),
-                    os.path.join(visu_save_dir, f"train_{i}_gt_transfered.exr"),
+                    os.path.join(visu_save_dir, f"train_{i + crop_offset}_gt_transfered.exr"),
                     color_profile="lin_rec2020",
                 )
 
@@ -1706,18 +1778,7 @@ class PRGBImageToImageNNTraining(ImageToImageNNTraining):
         #     loss = loss * self.train_lambda + bpp
         # print(f"loss time: {time.time()-last_time}")
         # last_time = time.time()
-        # backpropagate and optimize
-        try:
-            finite_backward(loss, optimizer)
-        except FloatingPointError:
-            torch.save(batch, os.path.join(self.save_dpath, "nonfinite_batch.pt"))
-            raise
-        # print(f"backward time: {time.time()-last_time}")
-        # last_time = time.time()
-        optimizer.step()
-        # print(f"optimizer time: {time.time()-last_time}")
-        # last_time = time.time()
-        return loss.item()
+        return loss
 
     def _dbg_output_testval_images(
         self,

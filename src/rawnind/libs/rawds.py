@@ -149,7 +149,10 @@ class RawImageDataset:
             )
             # ensure there are sufficient valid pixels
             attempts: int = 0
-            while mask_crops[crop_i].sum() / self.crop_size**2 < MAX_MASKED:
+            valid = mask_crops[crop_i]
+            rgb_pair = yimg is not None and yimg.shape[-3] == 3
+            minimum = (1 - MAX_MASKED) * valid.numel() if rgb_pair else MAX_MASKED * self.crop_size**2
+            while valid.sum() < minimum:
                 if attempts >= MAX_RANDOM_CROP_ATTEMPS:
                     return False
                 self.make_a_random_crop(
@@ -185,8 +188,9 @@ class RawImageDataset:
 
         Modifies x_crops[crop_i] and mask_crops[crop_i] in-place.
         """
-        hstart = random.randrange(max_start_h)
-        vstart = random.randrange(max_start_v)
+        include_edge = int(yimg is not None and yimg.shape[-3] == 3)
+        hstart = random.randrange(max_start_h + include_edge)
+        vstart = random.randrange(max_start_v + include_edge)
         hstart -= hstart % 2  # maintain Bayer pattern
         vstart -= vstart % 2  # maintain Bayer pattern
         # print(

@@ -51,8 +51,8 @@ def resolve_checkpoint(model_dir: Path, checkpoint: Path | None, metric: str) ->
 
 
 def validate_experiment_args(args: dict) -> None:
-    if args.get("in_channels") != 4:
-        raise ValueError("darktable Bayer export requires in_channels: 4")
+    if args.get("in_channels") not in (3, 4):
+        raise ValueError("darktable export requires in_channels: 3 or 4")
     if args.get("preupsample", False):
         raise ValueError("darktable Bayer export does not support preupsample models")
     if args.get("iso_conditioning", False):
@@ -99,10 +99,10 @@ def load_checkpoint(model: torch.nn.Module, checkpoint: Path) -> None:
     model.load_state_dict(state_dict, strict=True)
 
 
-def export_onnx(model: torch.nn.Module, output: Path, tile_size: int, opset: int) -> None:
+def export_onnx(model: torch.nn.Module, output: Path, tile_size: int, opset: int, in_channels: int = 4) -> None:
     if tile_size <= 0 or tile_size % 16:
         raise ValueError("tile size must be a positive multiple of 16")
-    sample = torch.zeros(1, 4, tile_size, tile_size, dtype=torch.float32)
+    sample = torch.zeros(1, in_channels, tile_size, tile_size, dtype=torch.float32)
     torch.onnx.export(
         model,
         sample,
@@ -122,19 +122,21 @@ def validate_onnx_parity(
     tile_size: int,
     atol: float = 1e-5,
     rtol: float = 1e-4,
+    in_channels: int = 4,
 ) -> None:
     import onnx
     import onnxruntime as ort
 
     onnx_model = onnx.load(onnx_path)
     onnx.checker.check_model(onnx_model)
-    session = ort.InferenceSession(
-        str(onnx_path), providers=["CPUExecutionProvider"]
-    )
+    options = ort.SessionOptions()
+    options.intra_op_num_threads = min(torch.get_num_threads(), 4)
+    session = ort.InferenceSession(str(onnx_path), sess_options=options, providers=["CPUExecutionProvider"])
     model_input = session.get_inputs()
     model_output = session.get_outputs()
-    expected_input = [1, 4, tile_size, tile_size]
-    expected_output = [1, 3, tile_size * 2, tile_size * 2]
+    size = tile_size * (2 if in_channels == 4 else 1)
+    expected_input = [1, in_channels, tile_size, tile_size]
+    expected_output = [1, 3, size, size]
     if len(model_input) != 1 or model_input[0].shape != expected_input:
         raise ValueError(
             f"unexpected ONNX input metadata: {[(item.name, item.shape) for item in model_input]}"
@@ -145,7 +147,7 @@ def validate_onnx_parity(
         )
 
     generator = torch.Generator().manual_seed(2026)
-    sample = torch.rand(1, 4, tile_size, tile_size, generator=generator)
+    sample = torch.rand(1, in_channels, tile_size, tile_size, generator=generator)
     with torch.inference_mode():
         torch_output = model(sample).numpy()
     [onnx_output] = session.run(None, {model_input[0].name: sample.numpy()})
@@ -180,7 +182,7 @@ def make_config(
 ) -> dict:
     darktable_arch = "utnet2" if args["arch"] == "unet" else args["arch"]
     output_scale = "match_gain" if args.get("match_gain") == "output" else "none"
-    return {
+    config = {
         "id": model_id,
         "name": name,
         "description": description,
@@ -211,6 +213,17 @@ def make_config(
             },
         },
     }
+    if args.get("in_channels") == 3:
+        config["model_card"]["scope"] = "Linear Rec.2020 RGB denoising"
+        del config["attributes"]["model_bayer"]
+        config["attributes"]["model_linear"] = {
+            "input_kind": "linear_v1",
+            "input_colorspace": "lin_rec2020",
+            "wb_norm": "none",
+            "output_scale": output_scale,
+            "target_mean": None,
+        }
+    return config
 
 
 def package_dtmodel(package_dir: Path, archive_path: Path) -> None:
@@ -242,7 +255,7 @@ def export_darktable_model(
     model_id = make_model_id(model_id or args.get("expname", model_dir.name))
     name = name or model_id
     description = description or (
-        f"{args['arch']} Bayer denoiser trained by RawNIND experiment "
+        f"{args['arch']} denoiser trained by RawNIND experiment "
         f"{args.get('expname', model_dir.name)}"
     )
     output_dir = output_dir.resolve()
@@ -257,9 +270,11 @@ def export_darktable_model(
     with tempfile.TemporaryDirectory(prefix=f".{model_id}-", dir=output_dir) as temp:
         temp_package_dir = Path(temp) / model_id
         temp_package_dir.mkdir()
-        onnx_path = temp_package_dir / "model_bayer.onnx"
-        export_onnx(model, onnx_path, tile_size, opset)
-        validate_onnx_parity(model, onnx_path, tile_size)
+        in_channels = args["in_channels"]
+        variant = "linear" if in_channels == 3 else "bayer"
+        onnx_path = temp_package_dir / f"model_{variant}.onnx"
+        export_onnx(model, onnx_path, tile_size, opset, in_channels=in_channels)
+        validate_onnx_parity(model, onnx_path, tile_size, in_channels=in_channels)
         config = make_config(
             args,
             model_id,

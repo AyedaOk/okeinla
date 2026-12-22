@@ -79,15 +79,15 @@ class NAFNet(nn.Module):
         dec_blk_nums=(2, 2, 2, 2),
     ):
         super().__init__()
-        if in_channels != 4:
-            raise ValueError("Bayer NAFNet requires four packed RGGB channels")
+        if in_channels not in (3, 4):
+            raise ValueError("NAFNet requires three RGB or four packed RGGB channels")
         if preupsample:
             raise ValueError("Bayer NAFNet does not support preupsample")
         if len(enc_blk_nums) != len(dec_blk_nums):
             raise ValueError("encoder and decoder stage counts must match")
 
         self.intro = nn.Conv2d(in_channels, funit, 3, padding=1)
-        self.ending = nn.Conv2d(funit, 12, 3, padding=1)
+        self.ending = nn.Conv2d(funit, 12 if in_channels == 4 else 3, 3, padding=1)
         self.encoders = nn.ModuleList()
         self.decoders = nn.ModuleList()
         self.downs = nn.ModuleList()
@@ -118,7 +118,7 @@ class NAFNet(nn.Module):
             )
 
         self.padder_size = 2 ** len(enc_blk_nums)
-        self.pixel_shuffle = nn.PixelShuffle(2)
+        self.pixel_shuffle = nn.PixelShuffle(2) if in_channels == 4 else nn.Identity()
 
     def forward(self, input):
         height, width = input.shape[-2:]

@@ -1,13 +1,16 @@
-# Use Okeinla 1.1
+# Use Okeinla 1.2
 
-Download the [1.1 snapshot](https://huggingface.co/AyedaOk/okeinla/tree/699e832c7af22515b7d746b23ad2fce9c678608d) and run `sha256sum -c SHA256SUMS` inside it. Below, `SNAP` is its absolute path. For Python tools, run `uv sync --group export` from the source root (Python 3.13+) and activate `.venv`.
+Run `sha256sum -c SHA256SUMS` inside the model snapshot. Below, `SNAP` is its absolute path. For Python tools, run `uv sync --group export` from the source root (Python 3.13+) and activate `.venv`.
 
 **Inference.** Pass a black-level corrected, white-level normalized float32 RGGB tile `[1,4,512,512]` without white balance. The opset-20 ONNX returns `[1,3,1024,1024]` linear camera RGB. Use mirror-cropped edge padding. Match each tile's output gain to the input mosaic before blending or color conversion; the gain can be negative, so keep signed float values until after gain recovery. See the snapshot's `onnx/model.json`.
+
+For linear input, demosaic and convert to linear Rec.2020 without white balance or exposure boost. `model_linear.onnx` takes and returns float32 `[1,3,512,512]`. Match the output mean to the input mean per tile with signed gain before clipping. See the [linear training recipe](linear/README.md).
 
 **Packaging.** Ship the published `darktable/okeinla.dtmodel`, or rebuild it from the benchmarked ONNX (from the source root):
 
 ```sh
-python release/package.py "$SNAP/onnx/model_bayer.onnx" okeinla.dtmodel
+python release/package.py "$SNAP/onnx/model_bayer.onnx" okeinla.dtmodel \
+  --linear "$SNAP/onnx/model_linear.onnx"
 sha256sum okeinla.dtmodel  # compare dtmodel_sha256 in release.json
 ```
 
@@ -20,6 +23,8 @@ python tools/export_darktable_model.py --model-dir ../../release \
 ```
 
 ## Fine-tuning
+
+This section describes the Bayer model carried forward from 1.1.
 
 Start with both `pytorch/iter_2940000.pt` and `.pt.opt` from [1.0](https://huggingface.co/AyedaOk/okeinla/tree/7d4480d305ac9a425832afb9c110ee0b1af0200a). Place them at the first config's `load_path` and beside it, respectively. The historical 2,940,000 label corresponds to Adam step 11,425. The fine-tune counts completed optimizer updates, including short data-loader passes.
 

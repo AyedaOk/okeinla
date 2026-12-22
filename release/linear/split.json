@@ -1,0 +1,2917 @@
+{
+  "seed": 2026,
+  "scenes": [
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "2pilesofplates",
+      "group": "RawNIND_rebuild_20261024/2pilesofplates",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "7D-1",
+      "group": "RawNIND_rebuild_20261024/7D-1",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "7D-3",
+      "group": "RawNIND_rebuild_20261024/7D-3",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "7D-4",
+      "group": "RawNIND_rebuild_20261024/7D-4",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "7D-5",
+      "group": "RawNIND_rebuild_20261024/7D-5",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "7D-6",
+      "group": "RawNIND_rebuild_20261024/7D-6",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "7D-7",
+      "group": "RawNIND_rebuild_20261024/7D-7",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Bark",
+      "group": "RawNIND_rebuild_20261024/Bark",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Blombukett",
+      "group": "RawNIND_rebuild_20261024/Blombukett",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "D60-2",
+      "group": "RawNIND_rebuild_20261024/D60-2",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "D60-3",
+      "group": "RawNIND_rebuild_20261024/D60-3",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Elplint",
+      "group": "RawNIND_rebuild_20261024/Elplint",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "European_hornbeam_bark",
+      "group": "RawNIND_rebuild_20261024/European_hornbeam_bark",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Iain01",
+      "group": "RawNIND_rebuild_20261024/Iain01",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Iain02",
+      "group": "RawNIND_rebuild_20261024/Iain01",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Kortlek",
+      "group": "RawNIND_rebuild_20261024/Kortlek",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Kyckling-i-kruka",
+      "group": "RawNIND_rebuild_20261024/Kyckling-i-kruka",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "LeslieMountains",
+      "group": "RawNIND_rebuild_20261024/LeslieMountains",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Leslie_circus_plant",
+      "group": "RawNIND_rebuild_20261024/Leslie_circus_plant",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Leslie_colorful_herbs",
+      "group": "RawNIND_rebuild_20261024/Leslie_colorful_herbs",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Leslie_pretty_flowers",
+      "group": "RawNIND_rebuild_20261024/Leslie_pretty_flowers",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Leslie_squares_and_heart_universe",
+      "group": "RawNIND_rebuild_20261024/Leslie_squares_and_heart_universe",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Lophophora_williamsii3",
+      "group": "RawNIND_rebuild_20261024/Lophophora_williamsii3",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Matthias_salt",
+      "group": "RawNIND_rebuild_20261024/Matthias_salt",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Metalldel",
+      "group": "RawNIND_rebuild_20261024/Metalldel",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-AmeriqueDuSud-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-AmeriqueDuSud-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-AraBleu-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-AraBleu-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-AraBleu-cropped-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-AraBleu-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-AraBleu-cropped-alt2-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-AraBleu-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-AraBleu-cropped-alt3-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-AraBleu-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-Armlessness-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-Armlessness-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-Bobo-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-Bobo-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-Bobo-alt-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-Bobo-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-C500D-mammal",
+      "group": "RawNIND_rebuild_20261024/MuseeL-C500D-mammal",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-CopteArch-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-CopteArch-C500D",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-DeutschesLandschwein-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-DeutschesLandschwein-A7C",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-Ghysels-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-Ghysels-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-HansVredemanDeVries-Thuscana1Visus-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-HansVredemanDeVries-Thuscana1Visus-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-KoenraadTinel-JeuneFilleAVelo-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-KoenraadTinel-JeuneFilleAVelo-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-Sepik-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-Sepik-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-Sepik-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-Sepik-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-Vanillekipferl-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-Vanillekipferl-C500D",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-ambon-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-ambon-A7C",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-birdsandfaces-MuseeL",
+      "group": "RawNIND_rebuild_20261024/MuseeL-birdsandfaces-MuseeL",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-birdsandfaces-closeup-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-birdsandfaces-MuseeL",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-colorfulchemicalsandbird-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-colorfulchemicalsandbird-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-coral-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-coral-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-coral2-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-coral-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-coral2-dark-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-coral-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-coral2close-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-coral-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-cross-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-cross-C500D",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-feathers-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-feathers-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-fercarbonyle-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-fercarbonyle-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-foot-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-foot-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-foot-alt-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-foot-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-foot-alt2-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-foot-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-fossil-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-fossil-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-fossil2-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-fossil-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-fossilizedleaf-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-fossilizedleaf-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-fruitbearer-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-fruitbearer-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-fuite-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-fuite-C500D",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-goat-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-goat-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-grassscene-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-grassscene-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-hanging-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-hanging-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-head-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-head-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-head-alt-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-head-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-headless-statue-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-headless-statue-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-helmets-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-helmets-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-horseface-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-horseface-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-idole-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-idole-C500D",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-inspiredlotus-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-inspiredlotus-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-inspiredlotus-alt-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-inspiredlotus-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-inspiredlotus-closeup-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-inspiredlotus-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-mammal-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-C500D-mammal",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-mammal-closeup-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-C500D-mammal",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-mask-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-mask-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-mineral-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-mineral-C500D",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-mushroomcandies-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-mushroomcandies-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-pedestal-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-pedestal-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-pinklotus-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-pinklotus-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-portrait-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-portrait-C500D",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-prettyflatstone-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-prettyflatstone-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-pufferfish-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-pufferfish-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-ram-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-ram-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-redcoral-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-redcoral-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-redstele-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-redstele-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-seastuff-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-seastuff-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-skeleton-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-skeleton-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-skull-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-skull-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-skull-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-skull-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-skull2-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-skull-A7C",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-sol-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-sol-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-sol-A7C-brighter",
+      "group": "RawNIND_rebuild_20261024/MuseeL-sol-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-sol-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-sol-A7C",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-sticks-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-sticks-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-sticks-dark-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-sticks-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-vasebleu-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-vasebleu-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-yombe-A7C",
+      "group": "RawNIND_rebuild_20261024/MuseeL-yombe-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "MuseeL-yombe-C500D",
+      "group": "RawNIND_rebuild_20261024/MuseeL-yombe-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "RB1850X",
+      "group": "RawNIND_rebuild_20261024/RB1850X",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Spydercheckr",
+      "group": "RawNIND_rebuild_20261024/Spydercheckr",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "TEST_7D-2",
+      "group": "RawNIND_rebuild_20261024/TEST_7D-2",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "TEST_D60-1",
+      "group": "RawNIND_rebuild_20261024/TEST_D60-1",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "TEST_Laura_Lemons_platformer",
+      "group": "RawNIND_rebuild_20261024/TEST_Laura_Lemons_platformer",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "TEST_MuseeL-Saint-Pierre-C500D",
+      "group": "RawNIND_rebuild_20261024/TEST_MuseeL-Saint-Pierre-C500D",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "TEST_MuseeL-bluebirds-A7C",
+      "group": "RawNIND_rebuild_20261024/TEST_MuseeL-bluebirds-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "TEST_MuseeL-vases-A7C",
+      "group": "RawNIND_rebuild_20261024/TEST_MuseeL-vases-A7C",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "TEST_Pen-pile",
+      "group": "RawNIND_rebuild_20261024/TEST_Pen-pile",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "TEST_TitusToys",
+      "group": "RawNIND_rebuild_20261024/TEST_TitusToys",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "TEST_Vaxt-i-trad",
+      "group": "RawNIND_rebuild_20261024/TEST_Vaxt-i-trad",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "TEST_boardgames_top",
+      "group": "RawNIND_rebuild_20261024/TEST_boardgames_top",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_LucieB_3apples",
+      "group": "RawNIND_rebuild_20261024/UNK_LucieB_3apples",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_LucieB_Coulicoco",
+      "group": "RawNIND_rebuild_20261024/UNK_LucieB_Coulicoco",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_LucieB_bedroom_tapestry",
+      "group": "RawNIND_rebuild_20261024/UNK_LucieB_bedroom_tapestry",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_LucieB_stick_figurine",
+      "group": "RawNIND_rebuild_20261024/UNK_LucieB_stick_figurine",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_LucieB_top_of_Expedit",
+      "group": "RawNIND_rebuild_20261024/UNK_LucieB_top_of_Expedit",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_TEST_LucieB_board",
+      "group": "RawNIND_rebuild_20261024/UNK_TEST_LucieB_board",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_TEST_LucieB_bw_drawing1",
+      "group": "RawNIND_rebuild_20261024/UNK_TEST_LucieB_bw_drawing1",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_TEST_LucieB_bw_drawing2",
+      "group": "RawNIND_rebuild_20261024/UNK_TEST_LucieB_bw_drawing1",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_TEST_LucieB_groceries",
+      "group": "RawNIND_rebuild_20261024/UNK_TEST_LucieB_groceries",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_TEST_LucieB_painted_plants",
+      "group": "RawNIND_rebuild_20261024/UNK_TEST_LucieB_painted_plants",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "UNK_TEST_LucieB_painted_wallpaper",
+      "group": "RawNIND_rebuild_20261024/UNK_TEST_LucieB_painted_wallpaper",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "Vani_elephant",
+      "group": "RawNIND_rebuild_20261024/Vani_elephant",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "ads",
+      "group": "RawNIND_rebuild_20261024/ads",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "another_hole_in_the_wall",
+      "group": "RawNIND_rebuild_20261024/another_hole_in_the_wall",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "another_hole_in_the_wall_brighter",
+      "group": "RawNIND_rebuild_20261024/another_hole_in_the_wall",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "applebag",
+      "group": "RawNIND_rebuild_20261024/applebag",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "apples_butternut",
+      "group": "RawNIND_rebuild_20261024/apples_butternut",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "back_of_green_rug_at_night",
+      "group": "RawNIND_rebuild_20261024/back_of_green_rug_at_night",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "back_of_green_rug_daylight",
+      "group": "RawNIND_rebuild_20261024/back_of_green_rug_at_night",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "bananapi",
+      "group": "RawNIND_rebuild_20261024/bananapi",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "bananas_et_al",
+      "group": "RawNIND_rebuild_20261024/bananas_et_al",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "bark_beetled_log",
+      "group": "RawNIND_rebuild_20261024/bark_beetled_log",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "big_bookshelf_1",
+      "group": "RawNIND_rebuild_20261024/big_bookshelf_1",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "big_bookshelf_2",
+      "group": "RawNIND_rebuild_20261024/big_bookshelf_2",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "bits",
+      "group": "RawNIND_rebuild_20261024/bits",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "blood_oranges",
+      "group": "RawNIND_rebuild_20261024/blood_oranges",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "boardgames_bot",
+      "group": "RawNIND_rebuild_20261024/TEST_boardgames_top",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "buches2",
+      "group": "RawNIND_rebuild_20261024/buches2",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "cactus",
+      "group": "RawNIND_rebuild_20261024/cactus",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "clothes",
+      "group": "RawNIND_rebuild_20261024/clothes",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "cones_at_night",
+      "group": "RawNIND_rebuild_20261024/cones_at_night",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "conferences",
+      "group": "RawNIND_rebuild_20261024/conferences",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "consignes",
+      "group": "RawNIND_rebuild_20261024/consignes",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "consignes_brighter",
+      "group": "RawNIND_rebuild_20261024/consignes",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "copeaux",
+      "group": "RawNIND_rebuild_20261024/copeaux",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "copeaux_",
+      "group": "RawNIND_rebuild_20261024/copeaux",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "couch",
+      "group": "RawNIND_rebuild_20261024/couch",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "damaged_root",
+      "group": "RawNIND_rebuild_20261024/damaged_root",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "dirtymug",
+      "group": "RawNIND_rebuild_20261024/dirtymug",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "door_to_the_outside_world",
+      "group": "RawNIND_rebuild_20261024/door_to_the_outside_world",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "droids_and_rocks",
+      "group": "RawNIND_rebuild_20261024/droids_and_rocks",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "drying_apple_seeds",
+      "group": "RawNIND_rebuild_20261024/drying_apple_seeds",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "dustpan",
+      "group": "RawNIND_rebuild_20261024/dustpan",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "fan",
+      "group": "RawNIND_rebuild_20261024/fan",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "fire_starters",
+      "group": "RawNIND_rebuild_20261024/fire_starters",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "fireplace",
+      "group": "RawNIND_rebuild_20261024/fireplace",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "foodstuff2",
+      "group": "RawNIND_rebuild_20261024/foodstuff2",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "gaine",
+      "group": "RawNIND_rebuild_20261024/gaine",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "ground_duct",
+      "group": "RawNIND_rebuild_20261024/ground_duct",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "hatted_penguin",
+      "group": "RawNIND_rebuild_20261024/hatted_penguin",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "helmet",
+      "group": "RawNIND_rebuild_20261024/helmet",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "holed_wall",
+      "group": "RawNIND_rebuild_20261024/holed_wall",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "icing",
+      "group": "RawNIND_rebuild_20261024/icing",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "icteam_mug_logo",
+      "group": "RawNIND_rebuild_20261024/icteam_mug_logo",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "in_piano_dark",
+      "group": "RawNIND_rebuild_20261024/in_piano_dark",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "in_piano_lit",
+      "group": "RawNIND_rebuild_20261024/in_piano_dark",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "key_holder_with_wallet",
+      "group": "RawNIND_rebuild_20261024/key_holder_with_wallet",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "kimiko",
+      "group": "RawNIND_rebuild_20261024/kimiko",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "logpile",
+      "group": "RawNIND_rebuild_20261024/logpile",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "logpile_closeup",
+      "group": "RawNIND_rebuild_20261024/logpile",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "mjbookshelf1",
+      "group": "RawNIND_rebuild_20261024/mjbookshelf1",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "mjbookshelf2",
+      "group": "RawNIND_rebuild_20261024/mjbookshelf1",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "multiprise",
+      "group": "RawNIND_rebuild_20261024/multiprise",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "oranges_apple",
+      "group": "RawNIND_rebuild_20261024/oranges_apple",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "penne",
+      "group": "RawNIND_rebuild_20261024/penne",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "plomberie",
+      "group": "RawNIND_rebuild_20261024/plomberie",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "portemanteau",
+      "group": "RawNIND_rebuild_20261024/portemanteau",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "rad_control",
+      "group": "RawNIND_rebuild_20261024/rad_control",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "redbox",
+      "group": "RawNIND_rebuild_20261024/redbox",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "serrure",
+      "group": "RawNIND_rebuild_20261024/serrure",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "sewingmachine",
+      "group": "RawNIND_rebuild_20261024/sewingmachine",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "sprouting_garlic",
+      "group": "RawNIND_rebuild_20261024/sprouting_garlic",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "stapled",
+      "group": "RawNIND_rebuild_20261024/stapled",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "steamdeck",
+      "group": "RawNIND_rebuild_20261024/steamdeck",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "steamdeck1603",
+      "group": "RawNIND_rebuild_20261024/steamdeck",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "stove3",
+      "group": "RawNIND_rebuild_20261024/stove3",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "tapedduct",
+      "group": "RawNIND_rebuild_20261024/tapedduct",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "target",
+      "group": "RawNIND_rebuild_20261024/target",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "thermostat4",
+      "group": "RawNIND_rebuild_20261024/thermostat4",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "wet_charred_wood",
+      "group": "RawNIND_rebuild_20261024/wet_charred_wood",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "white_cat",
+      "group": "RawNIND_rebuild_20261024/white_cat",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "whiteboard",
+      "group": "RawNIND_rebuild_20261024/whiteboard",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "wide_desk_angle",
+      "group": "RawNIND_rebuild_20261024/wide_desk_angle",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "wool_basket",
+      "group": "RawNIND_rebuild_20261024/wool_basket",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_rebuild_20261024",
+      "scene": "wool_remotes",
+      "group": "RawNIND_rebuild_20261024/wool_remotes",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0001",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0001",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0002",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0002",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0003",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0003",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0004",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0004",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0005",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0005",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0006",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0006",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0007",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0007",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0008",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0008",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0009",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0009",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0010",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0010",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0011",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0011",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0012",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0012",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0013",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0013",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0014",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0014",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0015",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0015",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0016",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0016",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0017",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0017",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0018",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0018",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0019",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0019",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0020",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0020",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0021",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0021",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0022",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0022",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0023",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0023",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0024",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0024",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0025",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0025",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0026",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0026",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0027",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0027",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0028",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0028",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0029",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0029",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0030",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0030",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0031",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0031",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0032",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0032",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0033",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0033",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0034",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0034",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0035",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0035",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0036",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0036",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0037",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0037",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0038",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0038",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0039",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0039",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0040",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0040",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0041",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0041",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0042",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0042",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0043",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0043",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0044",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0044",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0045",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0045",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0046",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0046",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0047",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0047",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0048",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0048",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0049",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0049",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0050",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0050",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0051",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0051",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0052",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0052",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0053",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0053",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0054",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0053",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0055",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0055",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0056",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0056",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0057",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0057",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0058",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0058",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0059",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0059",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0060",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0060",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0061",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0061",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0062",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0062",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0063",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0063",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0064",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0064",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0065",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0065",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0066",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0066",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0067",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0067",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0068",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0068",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0069",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0069",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0070",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0070",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0071",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0071",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0072",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0072",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0073",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0073",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0074",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0074",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0075",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0075",
+      "split": "excluded",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0076",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0076",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0077",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0077",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0078",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0078",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0079",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0079",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0080",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0080",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0081",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0081",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0082",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0082",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0083",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0083",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0084",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0084",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0085",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0085",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0086",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0086",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0087",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0087",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0088",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0088",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0089",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0089",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0090",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0090",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0091",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0091",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0092",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0092",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0093",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0093",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0094",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0094",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0095",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0095",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0096",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0096",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0097",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0097",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0098",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0098",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0099",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0099",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0100",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0100",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0101",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0101",
+      "split": "validation",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0102",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0102",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0103",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0103",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0104",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0104",
+      "split": "test",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0105",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0105",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_Okeinla_rebuild_20261024",
+      "scene": "Scene_0106",
+      "group": "RawNIND_Okeinla_rebuild_20261024/Scene_0106",
+      "split": "train",
+      "cfa": "Bayer"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/BruegelLibraryS1",
+      "group": "RawNIND_XTrans_m9/BruegelLibraryS1",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/BruegelLibraryS2",
+      "group": "RawNIND_XTrans_m9/BruegelLibraryS1",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/CourtineDeVillersDebris",
+      "group": "RawNIND_XTrans_m9/CourtineDeVillersDebris",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/GR",
+      "group": "RawNIND_XTrans_m9/GR",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/Homarus-americanus",
+      "group": "RawNIND_XTrans_m9/Homarus-americanus",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/LaptopInLibrary",
+      "group": "RawNIND_XTrans_m9/LaptopInLibrary",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/Leonidas",
+      "group": "RawNIND_XTrans_m9/Leonidas",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MVB-1887GrandPlace",
+      "group": "RawNIND_XTrans_m9/MVB-1887GrandPlace",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MVB-Bombardement",
+      "group": "RawNIND_XTrans_m9/MVB-Bombardement",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MVB-JardinBotanique",
+      "group": "RawNIND_XTrans_m9/MVB-JardinBotanique",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MVB-LouveFire",
+      "group": "RawNIND_XTrans_m9/MVB-LouveFire",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MVB-Sainte-Anne",
+      "group": "RawNIND_XTrans_m9/MVB-Sainte-Anne",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MVB-Urania",
+      "group": "RawNIND_XTrans_m9/MVB-Urania",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MVB-heraldicLion",
+      "group": "RawNIND_XTrans_m9/MVB-heraldicLion",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-AnneBonnet",
+      "group": "RawNIND_XTrans_m9/MuseeL-AnneBonnet",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-AraPacis",
+      "group": "RawNIND_XTrans_m9/MuseeL-AraPacis",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-Bobo",
+      "group": "RawNIND_rebuild_20261024/MuseeL-Bobo-A7C",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-GhyselsHera",
+      "group": "RawNIND_XTrans_m9/MuseeL-GhyselsHera",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-JeanRets",
+      "group": "RawNIND_XTrans_m9/MuseeL-JeanRets",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-MigQuinet",
+      "group": "RawNIND_XTrans_m9/MuseeL-MigQuinet",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-Moschophore",
+      "group": "RawNIND_XTrans_m9/MuseeL-Moschophore",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-Ndengese",
+      "group": "RawNIND_XTrans_m9/MuseeL-Ndengese",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-PDelvaux",
+      "group": "RawNIND_XTrans_m9/MuseeL-PDelvaux",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-RGB",
+      "group": "RawNIND_XTrans_m9/MuseeL-RGB",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-SergeVandercamP2",
+      "group": "RawNIND_XTrans_m9/MuseeL-SergeVandercamP2",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-TinelKoenraad",
+      "group": "RawNIND_XTrans_m9/MuseeL-TinelKoenraad",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-Vanillekipferl",
+      "group": "RawNIND_rebuild_20261024/MuseeL-Vanillekipferl-C500D",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-Vincent",
+      "group": "RawNIND_XTrans_m9/MuseeL-Vincent",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-ambon",
+      "group": "RawNIND_rebuild_20261024/MuseeL-ambon-A7C",
+      "split": "excluded",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-armlessness",
+      "group": "RawNIND_rebuild_20261024/MuseeL-Armlessness-A7C",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-byMarcGroessens",
+      "group": "RawNIND_XTrans_m9/MuseeL-byMarcGroessens",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-centrifuge",
+      "group": "RawNIND_XTrans_m9/MuseeL-centrifuge",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-clam",
+      "group": "RawNIND_XTrans_m9/MuseeL-clam",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-coral",
+      "group": "RawNIND_rebuild_20261024/MuseeL-coral-A7C",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-coral2",
+      "group": "RawNIND_rebuild_20261024/MuseeL-coral-A7C",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-cross",
+      "group": "RawNIND_rebuild_20261024/MuseeL-cross-C500D",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-fuite",
+      "group": "RawNIND_rebuild_20261024/MuseeL-fuite-C500D",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-hanging",
+      "group": "RawNIND_rebuild_20261024/MuseeL-hanging-A7C",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-head",
+      "group": "RawNIND_rebuild_20261024/MuseeL-head-A7C",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-heads",
+      "group": "RawNIND_XTrans_m9/MuseeL-heads",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-inspiredlotus",
+      "group": "RawNIND_rebuild_20261024/MuseeL-inspiredlotus-A7C",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-mask",
+      "group": "RawNIND_rebuild_20261024/MuseeL-mask-A7C",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-painting",
+      "group": "RawNIND_XTrans_m9/MuseeL-painting",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-pedestal",
+      "group": "RawNIND_rebuild_20261024/MuseeL-pedestal-A7C",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-pig",
+      "group": "RawNIND_XTrans_m9/MuseeL-pig",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-pinklotus",
+      "group": "RawNIND_rebuild_20261024/MuseeL-pinklotus-A7C",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-plaster",
+      "group": "RawNIND_XTrans_m9/MuseeL-plaster",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-ram",
+      "group": "RawNIND_rebuild_20261024/MuseeL-ram-A7C",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-shell",
+      "group": "RawNIND_XTrans_m9/MuseeL-shell",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-snakeAndMask",
+      "group": "RawNIND_XTrans_m9/MuseeL-snakeAndMask",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-stele",
+      "group": "RawNIND_XTrans_m9/MuseeL-stele",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-text",
+      "group": "RawNIND_XTrans_m9/MuseeL-text",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-theatre",
+      "group": "RawNIND_XTrans_m9/MuseeL-theatre",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-turtle",
+      "group": "RawNIND_XTrans_m9/MuseeL-turtle",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/MuseeL-yombe",
+      "group": "RawNIND_rebuild_20261024/MuseeL-yombe-A7C",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/Ottignies",
+      "group": "RawNIND_XTrans_m9/Ottignies",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/Sevenbicycles",
+      "group": "RawNIND_XTrans_m9/Sevenbicycles",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/Sint-Joris",
+      "group": "RawNIND_XTrans_m9/Sint-Joris",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/Stevin",
+      "group": "RawNIND_XTrans_m9/Stevin",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/banana",
+      "group": "RawNIND_XTrans_m9/banana",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/beads",
+      "group": "RawNIND_XTrans_m9/beads",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/bloop",
+      "group": "RawNIND_XTrans_m9/bloop",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/books",
+      "group": "RawNIND_XTrans_m9/books",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/butterflywall",
+      "group": "RawNIND_XTrans_m9/butterflywall",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/carpet",
+      "group": "RawNIND_XTrans_m9/carpet",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/chapel",
+      "group": "RawNIND_XTrans_m9/chapel",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/churchwindow",
+      "group": "RawNIND_XTrans_m9/churchwindow",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/claycreature",
+      "group": "RawNIND_XTrans_m9/claycreature",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/claycreatures",
+      "group": "RawNIND_XTrans_m9/claycreatures",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/claytools",
+      "group": "RawNIND_XTrans_m9/claytools",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/colorscreen",
+      "group": "RawNIND_XTrans_m9/colorscreen",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/corkboard",
+      "group": "RawNIND_XTrans_m9/corkboard",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/dechets",
+      "group": "RawNIND_XTrans_m9/dechets",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/directions",
+      "group": "RawNIND_XTrans_m9/directions",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/discardedglass",
+      "group": "RawNIND_XTrans_m9/discardedglass",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/droid",
+      "group": "RawNIND_XTrans_m9/droid",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/drowning",
+      "group": "RawNIND_XTrans_m9/drowning",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/dustyrubberduck",
+      "group": "RawNIND_XTrans_m9/dustyrubberduck",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/fabrics",
+      "group": "RawNIND_XTrans_m9/fabrics",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/fireextinguisher",
+      "group": "RawNIND_XTrans_m9/fireextinguisher",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/fruits",
+      "group": "RawNIND_XTrans_m9/fruits",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/gnome",
+      "group": "RawNIND_XTrans_m9/gnome",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/hanway",
+      "group": "RawNIND_XTrans_m9/hanway",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/holywater",
+      "group": "RawNIND_XTrans_m9/holywater",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/horn",
+      "group": "RawNIND_XTrans_m9/horn",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/kitchen",
+      "group": "RawNIND_XTrans_m9/kitchen",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/kitchen_light",
+      "group": "RawNIND_XTrans_m9/kitchen_light",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/knives",
+      "group": "RawNIND_XTrans_m9/knives",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/mixed_textures_1",
+      "group": "RawNIND_XTrans_m9/mixed_textures_1",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/mugshot",
+      "group": "RawNIND_XTrans_m9/mugshot",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/parking-keyboard",
+      "group": "RawNIND_XTrans_m9/parking-keyboard",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/partiallyeatenbanana",
+      "group": "RawNIND_XTrans_m9/partiallyeatenbanana",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/pastries",
+      "group": "RawNIND_XTrans_m9/pastries",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/piano",
+      "group": "RawNIND_XTrans_m9/piano",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/plants_under_light",
+      "group": "RawNIND_XTrans_m9/plants_under_light",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/rocks",
+      "group": "RawNIND_XTrans_m9/rocks",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/schooltop",
+      "group": "RawNIND_XTrans_m9/schooltop",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/semicircle",
+      "group": "RawNIND_XTrans_m9/semicircle",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/shells",
+      "group": "RawNIND_XTrans_m9/shells",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/soap",
+      "group": "RawNIND_XTrans_m9/soap",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/stairs",
+      "group": "RawNIND_XTrans_m9/stairs",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/stefantiek",
+      "group": "RawNIND_XTrans_m9/stefantiek",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/threebicycles",
+      "group": "RawNIND_XTrans_m9/threebicycles",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/totoro_plush",
+      "group": "RawNIND_XTrans_m9/totoro_plush",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/tree1",
+      "group": "RawNIND_XTrans_m9/tree1",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/tree2",
+      "group": "RawNIND_XTrans_m9/tree1",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/ursulines-building",
+      "group": "RawNIND_XTrans_m9/ursulines-building",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/ursulines-cone",
+      "group": "RawNIND_XTrans_m9/ursulines-cone",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/ursulines-red",
+      "group": "RawNIND_XTrans_m9/ursulines-red",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/vlc",
+      "group": "RawNIND_XTrans_m9/vlc",
+      "split": "validation",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/wall",
+      "group": "RawNIND_XTrans_m9/wall",
+      "split": "test",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/whistle",
+      "group": "RawNIND_XTrans_m9/whistle",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/wood_floor",
+      "group": "RawNIND_XTrans_m9/wood_floor",
+      "split": "train",
+      "cfa": "X-Trans"
+    },
+    {
+      "dataset": "RawNIND_XTrans_m9",
+      "scene": "XTrans/yellowrock",
+      "group": "RawNIND_XTrans_m9/yellowrock",
+      "split": "train",
+      "cfa": "X-Trans"
+    }
+  ]
+}

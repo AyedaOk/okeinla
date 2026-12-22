@@ -1,0 +1,48 @@
+{
+  "training_xyz_to_rec2020": [
+    [
+      1.71666343,
+      -0.35567332,
+      -0.25336809
+    ],
+    [
+      -0.66667384,
+      1.61645574,
+      0.0157683
+    ],
+    [
+      0.01764248,
+      -0.04277698,
+      0.94224328
+    ]
+  ],
+  "darktable_master_xyz_to_rec2020": [
+    [
+      1.716651188,
+      -0.3556707838,
+      -0.2533662814
+    ],
+    [
+      -0.6666843518,
+      1.6164812366,
+      0.0157685458
+    ],
+    [
+      0.0176398574,
+      -0.0427706133,
+      0.9421031212
+    ]
+  ],
+  "policy": "Retain existing Bayer conversion and use identical matrix for X-Trans. Matrix coefficient differences are documented; no pixel-identical deployment claim.",
+  "darktable_commit": "ec0cccb07169c281bea522e8a54021363c396495",
+  "xtrans_demosaic": "Markesteijn 3-pass, color smoothing off",
+  "inference_demosaic": "Uses image history; may differ from preparation",
+  "wb_norm": "none",
+  "target_mean": null,
+  "max_abs_matrix_coefficient_difference": 0.00014015880000006753,
+  "darktable_installed": "5.0.1",
+  "darktable_source": "master ec0cccb07169c281bea522e8a54021363c396495",
+  "xtrans_processing": "Markesteijn 3-pass (method 1026), no WB, per-capture black/white, temperature disabled, colorin/colorout disabled, no enhancement",
+  "xtrans_pairing": "Central 1024 RGB crop selects GT by min alignment L1; align whole image, masked saturated camera-RGB pixels and anomalous loss; 1024 RGB crops on 768-pixel stride",
+  "bayer_preprocessing": "RawNIND raw.py uses OpenCV BayerRGGB2RGB_EA and black/white normalization without WB then libraw camera matrix inverse and training Rec.2020 matrix"
+}

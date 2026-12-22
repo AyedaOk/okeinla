@@ -1,7 +1,7 @@
 [project]
 name = "okeinla"
-version = "1.1.0"
-description = "Bayer RAW denoising and demosaicing by Ayeda O, derived from RawNIND"
+version = "1.2.0"
+description = "Bayer RAW and linear RGB denoising by Ayeda O, derived from RawNIND"
 readme = "README.md"
 license = "GPL-3.0-only"
 authors = [{name = "Ayeda O"}]
